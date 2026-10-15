@@ -1,0 +1,187 @@
+
+:root {
+  --kryesore: #e8622a;        
+  --kryesore-errët: #d3541f;  
+  --e-bardhë: #ffffff;
+  --e-errët: #1c1c1a;         
+  --fonti-tituj: "Libre Baskerville", Georgia, serif;
+  --fonti-tekst: "DM Sans", Arial, sans-serif;
+}
+
+
+* { box-sizing: border-box; }
+
+html, body {
+  height: 100%;
+  overflow: hidden;
+}
+
+body {
+  margin: 0;
+  font-family: var(--fonti-tekst);
+  color: var(--e-bardhë);
+  background: var(--e-errët);
+}
+
+img { display: block; }
+
+
+.gjeresia {
+  width: calc(100% - 128px);
+  max-width: 1280px;
+  margin-inline: auto;
+}
+
+
+.hero {
+  position: relative;
+  height: 100vh;        
+  color: var(--e-bardhë);
+  overflow: hidden;
+  background: var(--e-errët);
+}
+
+
+.hero-foto {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 60%;
+}
+
+
+.hero-hije {
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(90deg, rgba(28, 28, 26, 0.87) 0%, rgba(28, 28, 26, 0.58) 37%, rgba(28, 28, 26, 0.05) 75%),
+    linear-gradient(180deg, rgba(28, 28, 26, 0.4), transparent 25%, transparent 75%, rgba(28, 28, 26, 0.5));
+}
+
+
+.header {
+  position: relative;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 108px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.18);
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-family: var(--fonti-tituj);
+  font-size: 36px;
+  font-weight: 700;
+  line-height: 1;
+}
+
+.logo-ikona { font-size: 30px; }
+.pika { color: var(--kryesore); }
+
+.logo small {
+  display: block;
+  margin-top: 8px;
+  font-family: var(--fonti-tekst);
+  font-size: 8px;
+  font-weight: 500;
+  letter-spacing: 2px;
+}
+
+.menu {
+  display: flex;
+  align-items: center;
+  gap: 58px;           
+  font-size: 14px;
+  font-weight: 500;
+}
+
+
+.menu > a {
+  position: relative;
+  padding-block: 12px;
+  color: var(--e-bardhë);
+  text-decoration: none;
+}
+
+
+
+.menu .aktive::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 3px;
+  width: 18px;
+  height: 2px;
+  background: var(--kryesore);
+}
+
+
+.buton {
+  display: inline-flex;
+  align-items: center;
+  gap: 22px;
+  height: 54px;
+  padding: 0 28px;
+  background: var(--kryesore);
+  color: var(--e-bardhë);
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.hero-permbajtja {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  height: calc(100% - 185px);
+  min-height: 0;
+
+  padding: 32px 0 44px;
+}
+
+.mbititull {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 2px;
+  margin: 0 0 25px;
+}
+.mbititull span { width: 28px; height: 2px; background: var(--kryesore); }
+
+h1 {
+  font-family: var(--fonti-tituj);
+  font-size: 64px;
+  font-weight: 700;
+  line-height: 1.19;
+  margin: 0;
+}
+
+.hero-tekst {
+  color: #dcdcd6;
+  font-size: 14px;
+  line-height: 1.9;
+  margin: 26px 0 32px;
+}
+
+
+.hero-poshte {
+  position: relative;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 65px;
+  border-top: 1px solid rgba(255, 255, 255, 0.18);
+  font-size: 9px;
+  font-weight: 500;
+  letter-spacing: 2px;
+}
+
+
