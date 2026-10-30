@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Makinat — BLY Rent a Car</title>
+  <link rel="stylesheet" href="style.css" />
+  <style>
+    /* Stilet për rrjetën e makinave dhe opsionet cool */
+    .seksioni-faqa {
+      padding: 120px 20px 60px;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+    .titulli-faqes {
+      font-size: 2.5rem;
+      margin-bottom: 10px;
+    }
+    .pershkrimi-faqes {
+      color: #aaa;
+      margin-bottom: 30px;
+    }
+    .filtrat {
+      display: flex;
+      gap: 10px;
+      margin-bottom: 40px;
+      flex-wrap: wrap;
+    }
+    .filtri-btn {
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      color: #fff;
+      padding: 8px 18px;
+      border-radius: 20px;
+      cursor: pointer;
+      transition: all 0.3s ease;
+    }
+    .filtri-btn:hover, .filtri-btn.aktiv {
+      background: #fff;
+      color: #000;
+    }
+    .rrjeta-makinave {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+      gap: 25px;
+    }
+    .kartela-makine {
+      background: rgba(255, 255, 255, 0.03);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      border-radius: 16px;
+      padding: 20px;
+      transition: transform 0.3s ease, border-color 0.3s ease;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    .kartela-makine:hover {
+      transform: translateY(-5px);
+      border-color: rgba(255, 255, 255, 0.3);
+    }
+    .foto-makine {
+      width: 100%;
+      height: 180px;
+      object-fit: contain;
+      margin-bottom: 15px;
+    }
+    .emri-makines {
+      font-size: 1.3rem;
+      margin-bottom: 8px;
+    }
+    .detajet-makines {
+      display: flex;
+      justify-content: space-between;
+      color: #888;
+      font-size: 0.9rem;
+      margin-bottom: 15px;
+    }
+    .cmimi-kontener {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-top: 15px;
+      padding-top: 15px;
+      border-top: 1px solid rgba(255, 255, 255, 0.08);
+    }
+    .cmimi {
+      font-size: 1.2rem;
+      font-weight: bold;
+    }
+    .buton-rezervo {
+      background: #fff;
+      color: #000;
+      padding: 8px 16px;
+      border-radius: 8px;
+      text-decoration: none;
+      font-size: 0.85rem;
+      font-weight: bold;
+      transition: opacity 0.2s;
+    }
+    .buton-rezervo:hover {
+      opacity: 0.85;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header / Navigimi -->
+  <header class="header gjeresia" style="position: absolute; top: 0; left: 0; right: 0; z-index: 10;">
+    <div class="logo">
+      <span class="logo-ikona">&#128664;</span>
+      <span>BLY<span class="pika">.</span><small>RENT A CAR</small></span>
+    </div>
+    <nav class="menu">
+      <a href="rentAcar.html">Ballina</a>
+      <a class="aktive" href="makinat.html">Makinat</a>
+      <a href="rrethNesh.html">Rreth nesh</a>
+      <a class="buton" href="zgjidhMakinen.html">Zgjidh makinën &#8599;</a>
+    </nav>
+  </header>
+
+  <!-- Përmbajtja -->
+  <main class="seksioni-faqa">
+    <h1 class="titulli-faqes">Flota Jonë e Makinave</h1>
+    <p class="pershkrimi-faqes">Zgjidhni mjetin ideal për udhëtimin tuaj të ardhshëm me çmime konkurruese.</p>
+
+    <!-- Opsion Cool: Filtra Interaktivë -->
+    <div class="filtrat">
+      <button class="filtri-btn aktiv">Të gjitha</button>
+      <button class="filtri-btn">Ekonomike</button>
+      <button class="filtri-btn">SUV / Lux</button>
+      <button class="filtri-btn">Sportive</button>
+    </div>
+
+    <!-- Rrjeta e makinave me fotot tuaja nga GitHub -->
+    <div class="rrjeta-makinave">
+      
+      <div class="kartela-makine">
+        <img src="audi.png" alt="Audi" class="foto-makine" />
+        <div>
+          <h3 class="emri-makines">Audi A6</h3>
+          <div class="detajet-makines">
+            <span>&#9881; Automatike</span>
+            <span>&#9981; Naftë</span>
+          </div>
+        </div>
+        <div class="cmimi-kontener">
+          <span class="cmimi">50€ <small>/ditë</small></span>
+          <a href="zgjidhMakinen.html" class="buton-rezervo">Rezervo &#8599;</a>
+        </div>
+      </div>
+
+      <div class="kartela-makine">
+        <img src="bmw.png" alt="BMW" class="foto-makine" />
+        <div>
+          <h3 class="emri-makines">BMW M Sport</h3>
+          <div class="detajet-makines">
+            <span>&#9881; Automatike</span>
+            <span>&#9981; Benzinë</span>
+          </div>
+        </div>
+        <div class="cmimi-kontener">
+          <span class="cmimi">65€ <small>/ditë</small></span>
+          <a href="zgjidhMakinen.html" class="buton-rezervo">Rezervo &#8599;</a>
+        </div>
+      </div>
+
+      <div class="kartela-makine">
+        <img src="911.png" alt="Porsche 911" class="foto-makine" />
+        <div>
+          <h3 class="emri-makines">Porsche 911</h3>
+          <div class="detajet-makines">
+            <span>&#9881; Automatike</span>
+            <span>&#9981; Benzinë</span>
+          </div>
+        </div>
+        <div class="cmimi-kontener">
+          <span class="cmimi">120€ <small>/ditë</small></span>
+          <a href="zgjidhMakinen.html" class="buton-rezervo">Rezervo &#8599;</a>
+        </div>
+      </div>
+
+      <div class="kartela-makine">
+        <img src="golf.png" alt="Volkswagen Golf" class="foto-makine" />
+        <div>
+          <h3 class="emri-makines">Golf 7 VII</h3>
+          <div class="detajet-makines">
+            <span>&#9881; Manuale</span>
+            <span>&#9981; Naftë</span>
+          </div>
+        </div>
+        <div class="cmimi-kontener">
+          <span class="cmimi">35€ <small>/ditë</small></span>
+          <a href="zgjidhMakinen.html" class="buton-rezervo">Rezervo &#8599;</a>
+        </div>
+      </div>
+
+      <div class="kartela-makine">
+        <img src="kadiaq.png" alt="Skoda Kodiaq" class="foto-makine" />
+        <div>
+          <h3 class="emri-makines">Skoda Kodiaq SUV</h3>
+          <div class="detajet-makines">
+            <span>&#9881; Automatike</span>
+            <span>&#9981; 4x4 Naftë</span>
+          </div>
+        </div>
+        <div class="cmimi-kontener">
+          <span class="cmimi">55€ <small>/ditë</small></span>
+          <a href="zgjidhMakinen.html" class="buton-rezervo">Rezervo &#8599;</a>
+        </div>
+      </div>
+
+      <div class="kartela-makine">
+        <img src="yaris.png" alt="Toyota Yaris" class="foto-makine" />
+        <div>
+          <h3 class="emri-makines">Toyota Yaris</h3>
+          <div class="detajet-makines">
+            <span>&#9881; Automatike</span>
+            <span>&#128038; Hibride</span>
+          </div>
+        </div>
+        <div class="cmimi-kontener">
+          <span class="cmimi">30€ <small>/ditë</small></span>
+          <a href="zgjidhMakinen.html" class="buton-rezervo">Rezervo &#8599;</a>
+        </div>
+      </div>
+
+    </div>
+  </main>
+
+</body>
+</html>
