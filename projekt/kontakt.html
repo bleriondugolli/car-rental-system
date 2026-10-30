@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kontakt — BLY Rent a Car</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="kontakt.css" />
+</head>
+<body>
+  <header class="header gjeresia">
+    <a class="logo" href="rentAcar.html" aria-label="BLY Rent a Car - Ballina">
+      <span class="logo-ikona">&#128664;</span>
+      <span>BLY<span class="pika">.</span><small>RENT A CAR</small></span>
+    </a>
+    <nav class="menu" aria-label="Navigimi kryesor">
+      <a href="rentAcar.html">Ballina</a>
+      <a href="kushtet.html">Kushtet e qirasë</a>
+      <a href="rrethNesh.html">Rreth nesh</a>
+      <a class="aktive" href="kontakt.html">Kontakt</a>
+      <a class="buton" href="zgjidhMakinen.html">Zgjidh makinën &#8599;</a>
+    </nav>
+  </header>
+
+  <main class="faqja-kontakt">
+    <section class="kontakt-hyrje">
+      <p class="mbititull"><span></span> BLY · RENT A CAR</p>
+      <h1>Jemi këtu<br />për udhëtimin tënd.</h1>
+      <p class="hyrje-tekst">
+        Ke pyetje për rezervimin apo flotën tonë? Na kontakto dhe do të të ndihmojmë të gjesh makinën e duhur.
+      </p>
+    </section>
+
+    <section class="kontakt-permbajtja" aria-label="Informacionet e kontaktit dhe formulari">
+      <div class="kontakt-info">
+        <h2>Na kontakto</h2>
+        <p class="kontakt-pershkrimi">Zgjidh mënyrën që të përshtatet më shumë.</p>
+
+        <a class="kontakt-kartela" href="tel:+38344123456">
+          <span class="kontakt-ikona" aria-hidden="true">&#9742;</span>
+          <span><small>TELEFONI</small><strong>+383 49 550 938</strong></span>
+        </a>
+        <a class="kontakt-kartela" href="mailto:info@blyrentacar.com">
+          <span class="kontakt-ikona" aria-hidden="true">&#9993;</span>
+          <span><small>EMAIL</small><strong>info@blyrentacar.com</strong></span>
+        </a>
+        <div class="kontakt-kartela">
+          <span class="kontakt-ikona" aria-hidden="true">&#9906;</span>
+          <span><small>NA GJENI</small><strong>Prishtinë, Kosovë</strong></span>
+        </div>
+
+        <div class="orar-pune">
+          <h3>Orari i punës</h3>
+          <p><span>E hënë – e shtunë</span><span>08:00 – 20:00</span></p>
+          <p><span>E diel</span><span>09:00 – 17:00</span></p>
+          <p class="mbeshtetje">Mbështetje për klientët: 24/7</p>
+        </div>
+      </div>
+
+      <div class="kontakt-forma">
+        <h2>Dërgo një mesazh</h2>
+        <p class="kontakt-pershkrimi">Plotëso formularin dhe na trego si mund të të ndihmojmë.</p>
+        <form action="mailto:info@blyrentacar.com" method="post" enctype="text/plain">
+          <div class="fusha-forme">
+            <label for="emri">Emri dhe mbiemri</label>
+            <input id="emri" name="Emri" type="text" autocomplete="name" placeholder="Emri juaj" required />
+          </div>
+          <div class="fusha-forme">
+            <label for="email">Adresa e email-it</label>
+            <input id="email" name="Email" type="email" autocomplete="email" placeholder="ju@example.com" required />
+          </div>
+          <div class="fusha-forme">
+            <label for="telefoni">Telefoni <span>(opsionale)</span></label>
+            <input id="telefoni" name="Telefoni" type="tel" autocomplete="tel" placeholder="+383 ..." />
+          </div>
+          <div class="fusha-forme">
+            <label for="mesazhi">Mesazhi</label>
+            <textarea id="mesazhi" name="Mesazhi" rows="5" placeholder="Shkruaje mesazhin tënd këtu..." required></textarea>
+          </div>
+          <button class="dergo-btn" type="submit">Dërgo mesazhin <span aria-hidden="true">&#8599;</span></button>
+          <p class="forma-shenim">Dërgimi hap aplikacionin e email-it në pajisjen tënde.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

@@ -1,0 +1,226 @@
+html,
+body {
+  height: auto;
+  min-height: 100%;
+  overflow: auto;
+}
+
+body {
+  background:
+    radial-gradient(ellipse at 82% 12%, rgba(232, 98, 42, 0.1), transparent 30%),
+    var(--e-errët);
+}
+
+.header {
+  position: relative;
+  z-index: 1;
+  border-bottom-color: rgba(255, 255, 255, 0.12);
+}
+
+.header .logo {
+  color: var(--e-bardhë);
+  text-decoration: none;
+}
+
+.menu > a:not(.buton):hover {
+  color: var(--kryesore);
+}
+
+.faqja-kushte {
+  width: calc(100% - 48px);
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 72px 0 90px;
+}
+
+.kushte-hyrje {
+  max-width: 700px;
+  margin-bottom: 36px;
+}
+
+.kushte-hyrje .mbititull {
+  color: #dcdcd6;
+}
+
+.kushte-hyrje h1 {
+  font-size: clamp(2.8rem, 7vw, 4.5rem);
+}
+
+.kushte-hyrje > p:last-child {
+  max-width: 590px;
+  margin: 20px 0 0;
+  color: #aaa;
+  line-height: 1.8;
+}
+
+.njoftim-kushte {
+  display: flex;
+  gap: 14px;
+  align-items: flex-start;
+  margin-bottom: 28px;
+  padding: 18px 20px;
+  border: 1px solid rgba(232, 98, 42, 0.32);
+  border-radius: 12px;
+  background: rgba(232, 98, 42, 0.08);
+  color: #ddd;
+}
+
+.njoftim-kushte > span {
+  color: var(--kryesore);
+  font-size: 1.25rem;
+  line-height: 1.4;
+}
+
+.njoftim-kushte p {
+  margin: 0;
+  font-size: 0.9rem;
+  line-height: 1.7;
+}
+
+.kushte-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.kushte-kartela {
+  min-height: 220px;
+  padding: 24px;
+  border: 1px solid rgba(255, 255, 255, 0.09);
+  border-radius: 14px;
+  background: rgba(255, 255, 255, 0.035);
+}
+
+.kushte-numri {
+  display: inline-block;
+  margin-bottom: 22px;
+  color: var(--kryesore);
+  font-size: 0.76rem;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+}
+
+.kushte-kartela h2 {
+  margin: 0 0 10px;
+  font-family: var(--fonti-tituj);
+  font-size: 1.15rem;
+}
+
+.kushte-kartela p {
+  margin: 0;
+  color: #aaa;
+  font-size: 0.88rem;
+  line-height: 1.75;
+}
+
+.pyetje-kushte {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 24px;
+  margin-top: 40px;
+  padding: 28px;
+  border: 1px solid rgba(255, 255, 255, 0.09);
+  border-radius: 14px;
+  background: rgba(255, 255, 255, 0.035);
+}
+
+.pyetje-kushte .mbititull {
+  margin-bottom: 12px;
+  color: #ccc;
+}
+
+.pyetje-kushte h2 {
+  margin: 0;
+  font-family: var(--fonti-tituj);
+  font-size: clamp(1.25rem, 3vw, 1.8rem);
+}
+
+.pyetje-kushte > div > p:last-child {
+  margin: 10px 0 0;
+  color: #aaa;
+  font-size: 0.9rem;
+  line-height: 1.6;
+}
+
+.kontakt-btn {
+  flex: 0 0 auto;
+  text-decoration: none;
+}
+
+@media (max-width: 900px) {
+  .gjeresia {
+    width: calc(100% - 48px);
+  }
+
+  .header {
+    height: auto;
+    min-height: 92px;
+    gap: 20px;
+    flex-wrap: wrap;
+    padding-block: 18px;
+  }
+
+  .menu {
+    gap: 20px;
+    flex-wrap: wrap;
+  }
+
+  .menu .buton {
+    height: 44px;
+    padding-inline: 16px;
+  }
+
+  .kushte-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 680px) {
+  .gjeresia {
+    width: calc(100% - 36px);
+  }
+
+  .header {
+    align-items: flex-start;
+  }
+
+  .header .logo {
+    font-size: 30px;
+  }
+
+  .menu {
+    width: 100%;
+    justify-content: flex-start;
+    gap: 8px 18px;
+    font-size: 0.82rem;
+  }
+
+  .menu .buton {
+    height: auto;
+    min-height: 38px;
+  }
+
+  .faqja-kushte {
+    width: calc(100% - 36px);
+    padding: 52px 0 64px;
+  }
+
+  .kushte-hyrje h1 {
+    font-size: clamp(2.55rem, 12vw, 3.5rem);
+  }
+
+  .kushte-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .kushte-kartela {
+    min-height: 0;
+  }
+
+  .pyetje-kushte {
+    align-items: flex-start;
+    flex-direction: column;
+    padding: 24px 20px;
+  }
+}
