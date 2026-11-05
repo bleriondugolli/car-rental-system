@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Hyr në llogarinë tënde BLY Rent a Car." />
+  <title>Hyr — BLY Rent a Car</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="login.css" />
+</head>
+<body>
+  <header class="header gjeresia">
+    <a class="logo" href="rentAcar.html" aria-label="BLY Rent a Car - Ballina">
+      <span class="logo-ikona" aria-hidden="true">&#128664;</span>
+      <span>BLY<span class="pika">.</span><small>RENT A CAR</small></span>
+    </a>
+    <nav class="menu" aria-label="Navigimi kryesor">
+      <a href="rentAcar.html">Ballina</a>
+      <a href="kontakt.html">Kontakt</a>
+      <a class="buton" href="zgjidhMakinen.html">Zgjidh makinën &#8599;</a>
+    </nav>
+  </header>
+
+  <main class="login-faqja">
+    <section class="login-hyrje" aria-labelledby="login-titulli">
+      <p class="mbititull"><span></span> BLY · RENT A CAR</p>
+      <h1 id="login-titulli">Mirë se u ktheve.</h1>
+      <p class="login-pershkrimi">
+        Hyr në llogarinë tënde dhe vazhdo të planifikosh udhëtimin e radhës.
+      </p>
+      <p class="login-theks">
+        Makina e duhur për çdo udhëtim.
+        <span>Ti zgjedh destinacionin. Ne makinën.</span>
+      </p>
+    </section>
+
+    <section class="login-kartela" aria-labelledby="login-form-titulli">
+      <h2 id="login-form-titulli">Hyr në llogari</h2>
+      <p class="login-udhezim">Shkruaj të dhënat e llogarisë tënde.</p>
+
+      <form action="#" method="post">
+        <div class="login-fusha">
+          <label for="email">Adresa e email-it</label>
+          <input
+            id="email"
+            name="email"
+            type="email"
+            autocomplete="email"
+            placeholder="ju@example.com"
+            required
+          />
+        </div>
+
+        <div class="login-fusha">
+          <label for="password">Fjalëkalimi</label>
+          <input
+            id="password"
+            name="password"
+            type="password"
+            autocomplete="current-password"
+            placeholder="Shkruaj fjalëkalimin"
+            required
+          />
+        </div>
+
+        <div class="login-opsionet">
+          <label class="login-kujto">
+            <input type="checkbox" name="remember" />
+            <span>Më mbaj mend</span>
+          </label>
+          <a href="kontakt.html">Ke harruar fjalëkalimin?</a>
+        </div>
+
+        <button class="login-btn" type="submit">Hyr në llogari <span aria-hidden="true">&#8599;</span></button>
+      </form>
+      <p class="login-regjistrohu">Nuk ke llogari? <a href="regjistrohu.html">Regjistrohu</a></p>
+      <a class="login-kthim" href="rentAcar.html">&#8592; Kthehu te ballina</a>
+    </section>
+  </main>
+</body>
+</html>

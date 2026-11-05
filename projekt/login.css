@@ -1,0 +1,274 @@
+html,
+body {
+  height: auto;
+  min-height: 100%;
+  overflow: auto;
+}
+
+body {
+  min-height: 100vh;
+  background:
+    radial-gradient(ellipse at 18% 55%, rgba(232, 98, 42, 0.1), transparent 34%),
+    var(--e-errët);
+}
+
+.header {
+  border-bottom-color: rgba(255, 255, 255, 0.12);
+}
+
+.header .logo {
+  color: var(--e-bardhë);
+  text-decoration: none;
+}
+
+.menu > a:not(.buton) {
+  color: var(--e-bardhë);
+  text-decoration: none;
+}
+
+.menu > a:not(.buton):hover {
+  color: var(--kryesore);
+}
+
+.login-faqja {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(340px, 460px);
+  align-items: center;
+  gap: clamp(48px, 9vw, 128px);
+  width: calc(100% - 48px);
+  max-width: 1080px;
+  min-height: calc(100vh - 109px);
+  margin: 0 auto;
+  padding: 64px 0;
+}
+
+.login-hyrje {
+  max-width: 510px;
+}
+
+.login-hyrje .mbititull {
+  color: #dcdcd6;
+}
+
+.login-hyrje h1 {
+  font-size: clamp(2.8rem, 6vw, 4.5rem);
+}
+
+.login-pershkrimi {
+  max-width: 410px;
+  margin: 22px 0 0;
+  color: #aaa;
+  font-size: 1rem;
+  line-height: 1.8;
+}
+
+.login-theks {
+  margin: 54px 0 0;
+  padding-left: 18px;
+  border-left: 2px solid var(--kryesore);
+  font-family: var(--fonti-tituj);
+  font-size: 1.1rem;
+  line-height: 1.7;
+}
+
+.login-theks span {
+  display: block;
+  margin-top: 5px;
+  color: #888;
+  font-family: var(--fonti-tekst);
+  font-size: 0.78rem;
+}
+
+.login-kartela {
+  padding: 36px;
+  border: 1px solid rgba(255, 255, 255, 0.09);
+  border-radius: 16px;
+  background: rgba(255, 255, 255, 0.035);
+  box-shadow: 0 24px 70px rgba(0, 0, 0, 0.2);
+}
+
+.login-kartela h2 {
+  margin: 0;
+  font-family: var(--fonti-tituj);
+  font-size: 1.8rem;
+}
+
+.login-udhezim {
+  margin: 10px 0 28px;
+  color: #999;
+  font-size: 0.9rem;
+}
+
+.login-kartela form {
+  display: grid;
+  gap: 20px;
+}
+
+.login-fusha label {
+  display: block;
+  margin-bottom: 8px;
+  color: #ddd;
+  font-size: 0.85rem;
+}
+
+.login-fusha input {
+  width: 100%;
+  min-height: 48px;
+  padding: 12px 14px;
+  border: 1px solid rgba(255, 255, 255, 0.13);
+  border-radius: 8px;
+  outline: none;
+  background: rgba(0, 0, 0, 0.18);
+  color: var(--e-bardhë);
+  font: inherit;
+  font-size: 0.9rem;
+}
+
+.login-fusha input::placeholder {
+  color: #777;
+}
+
+.login-fusha input:focus {
+  border-color: var(--kryesore);
+}
+
+.login-opsionet {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  font-size: 0.78rem;
+}
+
+.login-kujto {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: #aaa;
+  cursor: pointer;
+}
+
+.login-kujto input {
+  width: 16px;
+  height: 16px;
+  accent-color: var(--kryesore);
+}
+
+.login-opsionet a,
+.login-kthim,
+.login-regjistrohu a,
+.login-kushtet a {
+  color: var(--kryesore);
+  text-decoration: none;
+}
+
+.login-opsionet a:hover,
+.login-kthim:hover,
+.login-regjistrohu a:hover,
+.login-kushtet a:hover {
+  color: var(--kryesore-errët);
+}
+
+.login-btn {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  min-height: 50px;
+  padding: 0 18px;
+  border: 0;
+  border-radius: 8px;
+  background: var(--kryesore);
+  color: var(--e-bardhë);
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.login-btn:hover {
+  background: var(--kryesore-errët);
+}
+
+.login-shenim {
+  margin: 20px 0 18px;
+  color: #888;
+  font-size: 0.75rem;
+  line-height: 1.6;
+}
+
+.login-kthim {
+  font-size: 0.82rem;
+}
+
+.login-regjistrohu {
+  margin: 22px 0 16px;
+  color: #999;
+  font-size: 0.85rem;
+}
+
+.login-regjistrohu a,
+.login-kushtet a {
+  font-weight: 600;
+}
+
+.login-kushtet {
+  align-items: flex-start;
+  font-size: 0.8rem;
+  line-height: 1.5;
+}
+
+.login-kushtet input {
+  flex: 0 0 16px;
+  margin-top: 2px;
+}
+
+@media (max-width: 760px) {
+  .gjeresia {
+    width: calc(100% - 36px);
+  }
+
+  .header {
+    height: auto;
+    min-height: 92px;
+    gap: 20px;
+    flex-wrap: wrap;
+    padding-block: 18px;
+  }
+
+  .menu {
+    gap: 12px 20px;
+    flex-wrap: wrap;
+  }
+
+  .menu .buton {
+    height: 44px;
+    padding-inline: 16px;
+  }
+
+  .login-faqja {
+    grid-template-columns: 1fr;
+    gap: 36px;
+    max-width: 520px;
+    min-height: auto;
+    padding: 52px 0 64px;
+  }
+
+  .login-theks {
+    display: none;
+  }
+}
+
+@media (max-width: 480px) {
+  .login-faqja {
+    width: calc(100% - 36px);
+  }
+
+  .login-kartela {
+    padding: 26px 20px;
+  }
+
+  .login-opsionet {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}
