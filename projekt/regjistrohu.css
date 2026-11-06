@@ -1,0 +1,14 @@
+@import url("login.css");
+
+.regjistrohu-rresht {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+@media (max-width: 480px) {
+  .regjistrohu-rresht {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+}
