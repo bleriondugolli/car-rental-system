@@ -7,7 +7,7 @@ body {
 
 body {
   background:
-    radial-gradient(ellipse at 82% 12%, rgba(232, 98, 42, 0.1), transparent 30%),
+    radial-gradient(ellipse at 82% 12%, rgba(56, 189, 248, 0.1), transparent 30%),
     var(--e-errët);
 }
 
@@ -105,7 +105,7 @@ a.kontakt-kartela:hover {
   flex: 0 0 44px;
   place-items: center;
   border-radius: 10px;
-  background: rgba(232, 98, 42, 0.13);
+  background: rgba(56, 189, 248, 0.13);
   color: var(--kryesore);
   font-size: 1.35rem;
 }
@@ -307,3 +307,5 @@ a.kontakt-kartela:hover {
     padding: 24px 20px;
   }
 }
+
+.dergo-btn { color: #061521; }

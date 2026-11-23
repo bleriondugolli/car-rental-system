@@ -7,7 +7,7 @@ body {
 
 body {
   background:
-    radial-gradient(ellipse at 82% 12%, rgba(232, 98, 42, 0.1), transparent 30%),
+    radial-gradient(ellipse at 82% 12%, rgba(56, 189, 248, 0.1), transparent 30%),
     var(--e-errët);
 }
 
@@ -59,9 +59,9 @@ body {
   align-items: flex-start;
   margin-bottom: 28px;
   padding: 18px 20px;
-  border: 1px solid rgba(232, 98, 42, 0.32);
+  border: 1px solid rgba(56, 189, 248, 0.32);
   border-radius: 12px;
-  background: rgba(232, 98, 42, 0.08);
+  background: rgba(56, 189, 248, 0.08);
   color: #ddd;
 }
 

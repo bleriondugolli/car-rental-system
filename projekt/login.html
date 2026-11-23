@@ -38,8 +38,14 @@
     <section class="login-kartela" aria-labelledby="login-form-titulli">
       <h2 id="login-form-titulli">Hyr në llogari</h2>
       <p class="login-udhezim">Shkruaj të dhënat e llogarisë tënde.</p>
+      <p class="login-sukses" id="registration-success" role="status" hidden>
+        Llogaria u krijua me sukses. Tani mund të hysh.
+      </p>
+      <p class="login-gabim" id="login-error" role="alert" hidden>
+        Email-i ose fjalëkalimi nuk është i saktë. Kontrollo të dhënat dhe provo përsëri.
+      </p>
 
-      <form action="#" method="post">
+      <form action="/account/login" method="post">
         <div class="login-fusha">
           <label for="email">Adresa e email-it</label>
           <input
@@ -69,14 +75,23 @@
             <input type="checkbox" name="remember" />
             <span>Më mbaj mend</span>
           </label>
-          <a href="kontakt.html">Ke harruar fjalëkalimin?</a>
+         
         </div>
 
         <button class="login-btn" type="submit">Hyr në llogari <span aria-hidden="true">&#8599;</span></button>
       </form>
       <p class="login-regjistrohu">Nuk ke llogari? <a href="regjistrohu.html">Regjistrohu</a></p>
-      <a class="login-kthim" href="rentAcar.html">&#8592; Kthehu te ballina</a>
+     
     </section>
   </main>
+  <script>
+    if (new URLSearchParams(window.location.search).get("registered") === "1") {
+      document.getElementById("registration-success").hidden = false;
+    }
+    if (new URLSearchParams(window.location.search).get("error") === "invalid") {
+      document.getElementById("login-error").hidden = false;
+    }
+  </script>
+<script src="/admin-nav.js" defer></script>
 </body>
 </html>

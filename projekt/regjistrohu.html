@@ -40,7 +40,7 @@
       <h2 id="regjistrohu-form-titulli">Krijo llogari</h2>
       <p class="login-udhezim">Plotëso të dhënat e mëposhtme për t'u regjistruar.</p>
 
-      <form action="#" method="post">
+      <form action="/account/register" method="post">
         <div class="regjistrohu-rresht">
           <div class="login-fusha">
             <label for="emri">Emri</label>
@@ -49,6 +49,7 @@
               name="emri"
               type="text"
               placeholder="Emri juaj"
+              maxlength="50"
               required
             />
           </div>
@@ -60,6 +61,7 @@
               name="mbiemri"
               type="text"
               placeholder="Mbiemri juaj"
+              maxlength="50"
               required
             />
           </div>
@@ -73,6 +75,7 @@
             type="email"
             autocomplete="email"
             placeholder="ju@example.com"
+            maxlength="100"
             required
           />
         </div>
@@ -84,6 +87,7 @@
             name="telefoni"
             type="tel"
             placeholder="+383 4X XXX XXX"
+            maxlength="20"
             required
           />
         </div>
@@ -96,6 +100,7 @@
             type="password"
             autocomplete="new-password"
             placeholder="Krijo fjalëkalimin"
+            minlength="8"
             required
           />
         </div>
@@ -121,8 +126,8 @@
       </form>
 
       <p class="login-regjistrohu">Ke tashmë llogari? <a href="login.html">Hyr këtu</a></p>
-      <a class="login-kthim" href="rentAcar.html">&#8592; Kthehu te ballina</a>
-    </section>
+     
   </main>
+<script src="/admin-nav.js" defer></script>
 </body>
 </html>
