@@ -1,0 +1,139 @@
+@import url("admin.css");
+
+:root { --background: #f1f6fb; --surface: #fff; --surface-raised: #f7fafc; --text: #17283d; --muted: #71839b; --border: #e0e8f1; --sky: #078bbd; --sky-hover: #27a7cf; --kryesore: #078bbd; --e-bardh: #fff; --e-erret: #17283d; }
+html, body { width: 100%; min-height: 100%; height: auto; overflow-x: hidden; overflow-y: auto; }
+body.site-shell-body { min-height: 100vh; display: grid; grid-template-columns: 258px minmax(0, 1fr); margin: 0; color: #17283d; background: #f1f6fb; font-family: "Segoe UI", Arial, sans-serif; }
+.site-sidebar { position: sticky; top: 0; height: 100vh; display: flex; flex-direction: column; padding: 26px 16px 18px; color: #d6e3ef; background: linear-gradient(180deg, #10263c, #12324d); }
+.site-brand { display: flex; align-items: center; gap: 12px; padding: 4px 10px 40px; color: #f6fbff; font-size: 18px; font-weight: 750; letter-spacing: -.35px; text-decoration: none; }
+.site-brand small { display: block; margin-top: 2px; color: #91a9bd; font-size: 9px; letter-spacing: 2px; }
+.site-brand-mark { width: 40px; height: 40px; display: grid; place-items: center; border-radius: 12px; color: white; background: linear-gradient(140deg, #23a8d0, #1476a5); font-size: 21px; }
+.site-side-label { margin: 0 10px 14px; color: #8ea8bd; font-size: 10px; font-weight: 750; letter-spacing: 1.35px; }
+.site-side-nav { display: grid; gap: 7px; }
+.site-side-nav .side-link { min-height: 46px; display: flex; align-items: center; gap: 13px; padding: 0 13px; border-radius: 10px; color: #c8d7e4; font-size: 13px; font-weight: 550; text-decoration: none; transition: background .18s, color .18s; }
+.site-side-nav .side-link:hover, .site-side-nav .side-link.active { color: #fff; background: rgba(255,255,255,.1); }
+.site-side-nav .side-link.active { box-shadow: inset 3px 0 #38bdf8; }
+.site-side-nav .nav-icon { width: 20px; color: #7ed3ef; font-size: 18px; text-align: center; }
+.site-sidebar-footer { margin-top: auto; padding: 15px 13px; border: 1px solid rgba(180,210,233,.13); border-radius: 12px; color: #d3e1ed; font-size: 12px; }
+.site-sidebar-footer small { display: block; margin: 4px 0 0 15px; color: #91a9bd; }
+.site-live-dot { width: 8px; height: 8px; display: inline-block; margin-right: 7px; border-radius: 50%; background: #30c58b; box-shadow: 0 0 0 3px rgba(48,197,139,.12); }
+.site-workspace { min-width: 0; }
+.site-topbar { position: sticky; top: 0; z-index: 20; min-height: 76px; display: flex; justify-content: space-between; align-items: center; gap: 20px; padding: 0 clamp(22px, 4vw, 58px); border: 0; border-bottom: 1px solid #e0e8f1; background: rgba(255,255,255,.96); box-shadow: none; backdrop-filter: blur(14px); }
+.site-search { width: min(43vw, 560px); height: 46px; display: flex; align-items: center; gap: 11px; margin: 0; padding: 0 15px; border: 1px solid #dce5ed; border-radius: 12px; color: #8091a4; background: #f8fafc; }
+.site-search input { width: 100%; min-height: 0; padding: 0; border: 0; outline: 0; color: #17283d; background: transparent; font: inherit; font-size: 13px; box-shadow: none; }
+.site-search input:focus { border: 0; box-shadow: none; }
+.site-search input::placeholder { color: #8998a8; }
+.site-topbar-right { display: flex; align-items: center; gap: 18px; }
+.site-status { padding: 8px 13px; border-radius: 20px; color: #087c9f; background: #e9f7fc; font-size: 12px; font-weight: 700; white-space: nowrap; }
+.site-status .site-live-dot { width: 7px; height: 7px; }
+.site-user { align-items: center; gap: 10px; padding-left: 18px; border-left: 1px solid #e0e8f1; }
+.site-user:not([hidden]) { display: flex; }
+.site-user strong, .site-user small { display: block; }
+.site-user strong { color: #17283d; font-size: 12px; }
+.site-user small { margin-top: 2px; color: #71839b; font-size: 10px; }
+.site-avatar { width: 38px; height: 38px; display: grid; place-items: center; border-radius: 50%; color: #087c9f; background: #e5f4fa; font-weight: 750; }
+.site-account-nav { display: flex; align-items: center; gap: 12px; }
+.site-account-nav a { display: inline-flex; align-items: center; min-height: 36px; padding: 0 11px; border-radius: 8px; color: #087da9; font-size: 12px; font-weight: 700; text-decoration: none; white-space: nowrap; }
+.site-account-nav a:hover { background: #eaf7fb; }
+.site-account-nav .account-register, .site-account-nav .account-logout { border: 1px solid #dce5ed; background: #fff; }
+.site-account-nav .account-register:hover, .site-account-nav .account-logout:hover { border-color: #b9d4e4; }
+.site-page-content { width: min(100%, 1500px); min-width: 0; margin: 0 auto; padding: 32px clamp(22px, 4vw, 58px) 40px; color: #17283d; }
+.site-page-content h1 { color: #17283d; font-family: "Segoe UI", Arial, sans-serif; font-size: clamp(28px, 3vw, 38px); font-weight: 750; line-height: 1.15; letter-spacing: -.8px; }
+.site-page-content h2, .site-page-content h3 { color: #17283d; font-family: "Segoe UI", Arial, sans-serif; font-weight: 700; }
+.site-page-content .kategori h2 { color: #fff; }
+.site-page-content p { color: #71839b; }
+.site-page-content .mbititull, .site-page-content .eyebrow { color: #087da9; }
+.site-page-content a { transition: color .18s, background .18s, border-color .18s, transform .18s; }
+.site-page-content :focus-visible, .site-sidebar a:focus-visible, .site-topbar a:focus-visible { outline: 3px solid rgba(7,139,189,.35); outline-offset: 3px; }
+.site-page-content input, .site-page-content select, .site-page-content textarea { color: #26394e; background: #fff; border-color: #dce5ed; }
+.site-page-content label { color: #53677e; }
+.site-page-content .btn, .site-page-content .buton, .site-page-content .login-btn, .site-page-content .dergo-btn { color: #fff; background: #078bbd; }
+.site-page-content .btn:hover, .site-page-content .buton:hover, .site-page-content .login-btn:hover, .site-page-content .dergo-btn:hover { color: #fff; background: #0879ae; }
+
+/* Vehicle selection */
+.site-page-content .faqe { min-height: auto; padding: 28px 0; }
+.site-page-content .faqe h1 { font-size: clamp(28px, 3vw, 36px); }
+.site-page-content .nentitull { margin: 8px 0 24px; color: #71839b; }
+.site-page-content .kthehu { margin: 0 0 16px; color: #71839b; }
+.site-page-content .kerr { border-color: #e0e8f1; border-radius: 14px; background: #fff; box-shadow: 0 8px 25px rgba(26,57,87,.045); }
+.site-page-content .kerr:hover { border-color: #a9ddec; box-shadow: 0 14px 30px rgba(26,57,87,.09); }
+.site-page-content .kerr h3 { color: #17283d; }
+.site-page-content .kerr ul, .site-page-content .cmimi small { color: #71839b; }
+.site-page-content .kerr .cmimi { color: #078bbd; }
+.site-page-content .kategori { border-color: #e0e8f1; border-radius: 14px; }
+.site-page-content form { border-color: #e0e8f1; border-radius: 14px; background: #fff; box-shadow: 0 8px 25px rgba(26,57,87,.04); }
+.site-page-content input:focus, .site-page-content select:focus, .site-page-content textarea:focus { border-color: #078bbd; box-shadow: 0 0 0 3px rgba(7,139,189,.12); }
+
+/* Sign in and registration */
+.site-page-content .login-faqja { width: 100%; max-width: 1180px; min-height: 0; gap: clamp(30px, 6vw, 90px); padding: 16px 0 30px; }
+.site-page-content .login-hyrje { max-width: 560px; }
+.site-page-content .login-hyrje h1 { color: #17283d; }
+.site-page-content .login-hyrje .mbititull { color: #087da9; }
+.site-page-content .login-pershkrimi { color: #71839b; }
+.site-page-content .login-theks { color: #26394e; }
+.site-page-content .login-theks span { color: #71839b; }
+.site-page-content .login-kartela { border-color: #e0e8f1; background: #fff; box-shadow: 0 14px 38px rgba(26,57,87,.08); }
+.site-page-content .login-kartela h2 { color: #17283d; }
+.site-page-content .login-kartela p { color: #71839b; }
+.site-page-content .login-sukses { border-color: #bfe8d1; color: #14704b; background: #effbf5; }
+.site-page-content .login-gabim { border-color: #f2caca; color: #a33c3c; background: #fff4f3; }
+.site-page-content .login-kartela form { box-shadow: none; }
+.site-page-content .login-kartela input { background: #fff; color: #17283d; }
+.site-page-content .login-kujto { color: #53677e; }
+
+/* About, conditions, contact */
+.site-page-content .seksioni-faqa { max-width: 1200px; padding: 16px 0 34px; }
+.site-page-content .titulli-faqes { color: #17283d; }
+.site-page-content .teksti-rreth { color: #61758d; }
+.site-page-content .stat-kuti { border-color: #e0e8f1; background: #fff; box-shadow: 0 8px 25px rgba(26,57,87,.04); }
+.site-page-content .stat-numri { color: #17283d; }
+.site-page-content .stat-etiketa { color: #71839b; }
+.site-page-content .pika-artikull h3 { color: #17283d; }
+.site-page-content .pika-artikull p { color: #71839b; }
+.site-page-content .faqja-kushte { width: 100%; max-width: 1240px; padding-top: 16px; }
+.site-page-content .kushte-hyrje h1, .site-page-content .kushte-kartela h2, .site-page-content .pyetje-kushte h2 { color: #17283d; }
+.site-page-content .kushte-hyrje > p:last-child, .site-page-content .kushte-kartela p, .site-page-content .pyetje-kushte p { color: #71839b; }
+.site-page-content .njoftim-kushte, .site-page-content .kushte-kartela, .site-page-content .pyetje-kushte { border-color: #e0e8f1; background: #fff; box-shadow: 0 8px 25px rgba(26,57,87,.04); }
+.site-page-content .kushte-numri { color: #078bbd; }
+.site-page-content .faqja-kontakt { width: 100%; max-width: 1240px; padding-top: 16px; }
+.site-page-content .kontakt-hyrje h1, .site-page-content .kontakt-permbajtja h2, .site-page-content .orar-pune h3, .site-page-content .kontakt-kartela strong, .site-page-content .fusha-forme label { color: #17283d; }
+.site-page-content .hyrje-tekst, .site-page-content .kontakt-pershkrimi, .site-page-content .orar-pune p, .site-page-content .forma-shenim { color: #71839b; }
+.site-page-content .kontakt-kartela, .site-page-content .orar-pune, .site-page-content .kontakt-forma { border-color: #e0e8f1; background: #fff; box-shadow: 0 8px 25px rgba(26,57,87,.04); }
+.site-page-content .kontakt-forma form { max-width: none; padding: 0; border: 0; box-shadow: none; }
+.site-page-content .kontakt-forma textarea, .site-page-content .kontakt-forma input { color: #26394e; background: #fff; }
+.site-page-content .kontakt-kartela small { color: #71839b; }
+.site-page-content .kontakt-ikona { color: #078bbd; background: #eaf7fb; }
+.site-page-content .contact-status { margin: 0 0 18px; padding: 12px 14px; border: 1px solid #cbdce8; border-radius: 9px; color: #496176; background: #f6fafc; font-size: 13px; }
+.site-page-content .contact-status.success { border-color: #bfe8d1; color: #14704b; background: #effbf5; }
+.site-page-content .contact-status.error { border-color: #f2caca; color: #a33c3c; background: #fff4f3; }
+.site-page-content .dergo-btn:disabled { opacity: .7; cursor: wait; }
+
+@media (max-width: 1050px) {
+  body.site-shell-body { grid-template-columns: 220px minmax(0,1fr); }
+  .site-page-content { padding-top: 25px; }
+  .site-status { display: none; }
+}
+@media (max-width: 700px) {
+  body.site-shell-body { display: block; }
+  .site-sidebar { position: static; width: 100%; height: auto; padding: 12px 14px; }
+  .site-brand { padding: 0 2px 12px; }
+  .site-side-label, .site-sidebar-footer { display: none; }
+  .site-side-nav { grid-template-columns: repeat(auto-fit, minmax(70px,1fr)); gap: 4px; }
+  .site-side-nav .side-link { min-height: 40px; justify-content: center; gap: 4px; padding: 4px; font-size: 10px; text-align: center; }
+  .site-side-nav .nav-icon { display: none; }
+  .site-topbar { min-height: 62px; padding: 8px 12px; gap: 8px; }
+  .site-search { width: 100%; height: 40px; }
+  .site-topbar-right { gap: 6px; }
+  .site-user { gap: 6px; padding-left: 7px; }
+  .site-user small { display: none; }
+  .site-avatar { width: 30px; height: 30px; }
+  .site-account-nav { gap: 2px; }
+  .site-account-nav a { padding: 0 7px; font-size: 10px; }
+  .site-page-content { padding: 20px 14px 30px; }
+  .site-page-content .login-faqja { grid-template-columns: 1fr; gap: 20px; padding: 10px 0; }
+  .site-page-content .login-theks { margin-top: 20px; }
+  .site-page-content .login-kartela { padding: 22px; }
+  .site-page-content .regjistrohu-rresht { grid-template-columns: 1fr; }
+  .site-page-content .faqja-kontakt, .site-page-content .faqja-kushte { padding: 10px 0; }
+  .site-page-content .kontakt-permbajtja { grid-template-columns: 1fr; }
+  .site-page-content .kushte-grid { grid-template-columns: 1fr; }
+}

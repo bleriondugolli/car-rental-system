@@ -1,44 +1,70 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="sq">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>BLY — Makina me qera, udhëtime pa kufij</title>
-  <link rel="stylesheet" href="style.css" />
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Zgjidh makin&#235;n e duhur p&#235;r udh&#235;timin t&#235;nd me BLY Rent a Car.">
+  <title>Ballina | BLY Rent a Car</title>
+  <link rel="stylesheet" href="rentAcar.css">
 </head>
-<body>
+<body class="home-body">
+  <aside class="home-sidebar">
+    <a class="home-brand" href="rentAcar.html"><span class="brand-mark">B</span><span>BLY <small>RENT A CAR</small></span></a>
+    <p class="side-label">MENUJA KRYESORE</p>
+    <nav class="home-nav" aria-label="Navigimi kryesor">
+      <a class="side-link active" href="rentAcar.html"><span class="nav-icon">&#9638;</span>Ballina</a>
+      <a class="side-link" href="zgjidhMakinen.html"><span class="nav-icon">&#9645;</span>Zgjidh makin&#235;n</a>
+      <a class="side-link" href="kushtet.html"><span class="nav-icon">&#9633;</span>Kushtet e qiras&euml;</a>
+      <a class="side-link" href="rrethNesh.html"><span class="nav-icon">&#8505;</span>Rreth nesh</a>
+      <a class="side-link" href="kontakt.html"><span class="nav-icon">&#9993;</span>Kontakt</a>
+    </nav>
+    <div class="sidebar-footer"><span class="live-dot"></span>Flota &euml;sht&euml; gati<small>BLY Rent a Car</small></div>
+  </aside>
 
-  <section class="hero">
-    <img class="hero-foto" src="images/BLY.png"  />
-    <div class="hero-hije"></div>
-
-    <header class="header gjeresia">
-      <div class="logo">
-        <span class="logo-ikona">&#128664;</span>
-        <span>BLY<span class="pika">.</span><small>RENT A CAR</small></span>
-      </div>
-      <nav class="menu">
-        <a class="aktive" href="rentAcar.html">Ballina</a>
-        <a href="kushtet.html">Kushtet e qirasë</a>
-        <a href="rrethNesh.html">Rreth nesh</a>
-        <a href="kontakt.html">Kontakt</a>
-        <a href="login.html">Hyr / Regjistrohu</a>
-        <a class="buton" href="zgjidhMakinen.html">Zgjidh makinën &#8599;</a>
+  <div class="home-shell">
+    <header class="home-topbar">
+      <label class="home-search"><span aria-hidden="true">&#128269;</span><input id="car-search" type="search" placeholder="K&euml;rko mark&euml;, model ose kategori..." aria-label="K&euml;rko automjet"></label>
+      <nav class="top-actions" aria-label="Llogaria">
+        <span class="service-status"><span class="live-dot"></span>Flota n&euml; dispozicion</span>
+        <span class="user-chip"><span class="avatar" id="user-avatar">B</span><span><strong id="user-name">Klient</strong><small id="user-role">Klient</small></span></span>
+        <a class="buton" href="login.html">Hyr</a>
+        <a class="buton" href="regjistrohu.html">Regjistrohu</a>
       </nav>
     </header>
 
-    <div class="hero-permbajtja gjeresia">
-      <p class="mbititull"><span></span> BLY · RENT A CAR</p>
-      <h1>Makina me qera.<br />Udhëtime<br />pa kufij.</h1>
-      <p class="hero-tekst">Nga qyteti te kthesat e bregdetit.<br />Makina e duhur për çdo udhëtim tënd.</p>
-    </div>
+    <main class="home-content" id="overview">
+      <div class="page-heading">
+        <div><p class="eyebrow">BLY RENT A CAR</p><h1>P&euml;rmbledhja e flot&euml;s</h1>
+          <p class="intro">Gjej makin&euml;n e p&euml;rshtatshme dhe planifiko udh&euml;timin t&euml;nd me leht&euml;si.</p></div>
+        <a class="primary-button" href="zgjidhMakinen.html">Shiko t&euml; gjitha makinat <span aria-hidden="true">&#8599;</span></a>
+      </div>
 
-    <div class="hero-poshte gjeresia">
-      <span>TI ZGJEDH DESTINACIONIN. NE MAKINËN.</span>
-      <span>&#8595;</span>
-    </div>
-  </section>
+      <section class="stat-grid" aria-label="P&euml;rmbledhja e flot&euml;s">
+        <article class="stat-card"><span class="stat-icon blue">&#9645;</span><p>Automjete n&euml; flot&euml;</p><strong id="car-total">&mdash;</strong><small>Makina t&euml; regjistruara</small></article>
+        <article class="stat-card"><span class="stat-icon violet">&#9633;</span><p>Kategori</p><strong id="category-total">&mdash;</strong><small>Zgjedhje p&euml;r &ccedil;do udh&euml;tim</small></article>
+        <article class="stat-card"><span class="stat-icon green">&#8364;</span><p>&Ccedil;mimi m&euml; i ul&euml;t</p><strong id="starting-price">&mdash;</strong><small>&Ccedil;mim ditor i qiras&euml;</small></article>
+        <article class="stat-card"><span class="stat-icon amber">&#9733;</span><p>Makinat m&euml; t&euml; reja</p><strong id="newest-year">&mdash;</strong><small>Viti m&euml; i ri n&euml; flot&euml;</small></article>
+      </section>
 
-<script src="/admin-nav.js" defer></script>
+      <section class="panel" id="cars">
+        <div class="panel-heading"><div><h2>Automjetet e disponueshme</h2><p>Zgjedhja e p&euml;rdit&euml;suar nga flota jon&euml;.</p></div>
+          <a class="secondary-button" href="zgjidhMakinen.html">Shfleto flot&euml;n</a></div>
+        <div class="table-wrap"><table><thead><tr><th>AUTOMJETI</th><th>KATEGORIA</th><th>VITI / UL&Euml;SE</th><th>TRANSMISIONI</th><th>&Ccedil;MIMI / DIT&Euml;</th><th></th></tr></thead>
+          <tbody id="car-rows"><tr><td colspan="6" class="empty-state">Po ngarkohet flota...</td></tr></tbody></table></div>
+      </section>
+
+      <section class="category-panel">
+        <div><p class="eyebrow">ZGJIDH SIPAS UDH&Euml;TIMIT</p><h2>&Ccedil;far&euml; makine po k&euml;rkon?</h2><p class="intro">Nga udh&euml;timet e shpejta n&euml; qytet deri te pushimet me familjen.</p></div>
+        <div class="category-links">
+          <a href="zgjidhMakinen.html#sportive">Sportive <span>&#8599;</span></a>
+          <a href="zgjidhMakinen.html#ekonomike">Ekonomike <span>&#8599;</span></a>
+          <a href="zgjidhMakinen.html#familjare">Familjare <span>&#8599;</span></a>
+        </div>
+      </section>
+      <footer class="page-footer">BLY Rent a Car <span>&middot;</span> Udh&euml;time pa kufij</footer>
+    </main>
+  </div>
+  <script src="/admin-nav.js" defer></script>
+  <script src="/rentAcar.js" defer></script>
 </body>
 </html>

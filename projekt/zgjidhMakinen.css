@@ -48,6 +48,7 @@ h1 { margin: 0 0 10px; font-family: 'DM Serif Display', Georgia, serif; font-siz
 .kategori::after { position: absolute; inset: 35% 0 0; background: linear-gradient(transparent, rgba(4, 14, 23, .88)); content: ''; }
 .kategori div { position: absolute; z-index: 1; bottom: 22px; left: 22px; }
 .kategori h2 { font-family: 'DM Serif Display', Georgia, serif; font-size: 1.9rem; }
+.site-page-content .kategori h2 { color: #fff !important; -webkit-text-fill-color: #fff; text-shadow: 0 2px 8px rgba(0, 0, 0, .7); }
 .kategori p { margin-top: 6px; color: var(--sky-hover); font-weight: 600; }
 
 .kerr { overflow: hidden; border: 1px solid var(--border); border-radius: 14px; background: var(--surface); box-shadow: 0 12px 32px rgba(0, 0, 0, .16); transition: transform .25s ease, border-color .25s ease, box-shadow .25s ease; }

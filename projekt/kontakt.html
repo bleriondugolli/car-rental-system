@@ -6,6 +6,7 @@
   <title>Kontakt — BLY Rent a Car</title>
   <link rel="stylesheet" href="style.css" />
   <link rel="stylesheet" href="kontakt.css" />
+  <link rel="stylesheet" href="/site-shell.css">
 </head>
 <body>
   <header class="header gjeresia">
@@ -39,9 +40,9 @@
           <span class="kontakt-ikona" aria-hidden="true">&#9742;</span>
           <span><small>TELEFONI</small><strong>+383 49 550 938</strong></span>
         </a>
-        <a class="kontakt-kartela" href="mailto:info@blyrentacar.com">
+        <a class="kontakt-kartela" href="mailto:blerjondugolli05@gmail.com">
           <span class="kontakt-ikona" aria-hidden="true">&#9993;</span>
-          <span><small>EMAIL</small><strong>info@blyrentacar.com</strong></span>
+          <span><small>EMAIL</small><strong>blerjondugolli05@gmail.com</strong></span>
         </a>
         <div class="kontakt-kartela">
           <span class="kontakt-ikona" aria-hidden="true">&#9906;</span>
@@ -59,7 +60,8 @@
       <div class="kontakt-forma">
         <h2>Dërgo një mesazh</h2>
         <p class="kontakt-pershkrimi">Plotëso formularin dhe na trego si mund të të ndihmojmë.</p>
-        <form action="mailto:info@blyrentacar.com" method="post" enctype="text/plain">
+        <p id="contact-status" class="contact-status" role="status" aria-live="polite" hidden></p>
+        <form id="contact-form" action="/contact/send" method="post">
           <div class="fusha-forme">
             <label for="emri">Emri dhe mbiemri</label>
             <input id="emri" name="Emri" type="text" autocomplete="name" placeholder="Emri juaj" required />
@@ -77,11 +79,12 @@
             <textarea id="mesazhi" name="Mesazhi" rows="5" placeholder="Shkruaje mesazhin tënd këtu..." required></textarea>
           </div>
           <button class="dergo-btn" type="submit">Dërgo mesazhin <span aria-hidden="true">&#8599;</span></button>
-          <p class="forma-shenim">Dërgimi hap aplikacionin e email-it në pajisjen tënde.</p>
+          <p class="forma-shenim">Pas dërgimit me sukses, formulari pastrohet automatikisht.</p>
         </form>
       </div>
     </section>
   </main>
-<script src="/admin-nav.js" defer></script>
+<script src="/site-shell.js" defer></script>
+<script src="/kontakt.js" defer></script>
 </body>
 </html>

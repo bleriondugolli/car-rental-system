@@ -6,21 +6,19 @@ fetch('/api/session', { credentials: 'same-origin' })
     const nav = document.querySelector('header nav');
     if (!nav) return;
 
-    if (session.isAdmin && !nav.querySelector('[data-admin-link]')) {
-      const adminLink = document.createElement('a');
-      adminLink.href = '/admin';
-      adminLink.textContent = 'Shto veture';
-      adminLink.dataset.adminLink = 'true';
-      adminLink.className = 'buton';
-      nav.append(adminLink);
-    }
+    document.querySelectorAll('nav a').forEach(link => {
+      const path = new URL(link.href, window.location.href).pathname.toLowerCase();
+      if (path === '/login.html' || path === '/regjistrohu.html') link.remove();
+      if (session.isAdmin && path === '/zgjidhmakinen.html') link.remove();
+      if (session.isAdmin && path === '/kontakt.html') link.remove();
+    });
 
     if (!nav.querySelector('[data-logout-link]')) {
       const logoutLink = document.createElement('a');
       logoutLink.href = '/logout';
       logoutLink.textContent = 'Dil';
       logoutLink.dataset.logoutLink = 'true';
-      logoutLink.className = 'buton';
+      logoutLink.className = 'buton nav-kompakt';
       nav.append(logoutLink);
     }
   })

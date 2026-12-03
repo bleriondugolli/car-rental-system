@@ -133,6 +133,13 @@ img { display: block; }
   font-weight: 600;
 }
 
+.menu .buton.nav-kompakt {
+  height: 42px;
+  gap: 10px;
+  padding: 0 18px;
+  font-size: 12px;
+}
+
 .hero-permbajtja {
   position: relative;
   display: flex;
